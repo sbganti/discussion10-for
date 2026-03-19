@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: black; 
+  text-align: center;
+}
+form {
+  background-color: #00274C; 
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  color: white; 
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+.required{
+  background-color: lightgray;
+}
+
+input[type="text"], input[type="number"] {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="submit"] {
+  background-color: #FFCB05; 
+  color: #00274C; 
+  padding: 10px;
+  width: 100%;
+}
+.radio-group {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.radio-group legend {
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.radio-group label {
+  display: inline; /* Keep labels next to radio buttons */
+  margin-right: 15px;
+  font-weight: normal;
+}
+input[type="submit"] {
+  background-color: #FFCB05; 
+  color: #00274C; 
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
